@@ -1,0 +1,50 @@
+{
+  "title": "Code and item-level outputs for \"Sensitivity Is Not Fragility: Decomposing Prompt Effects in Instruction-Tuned and Base Language Models\"",
+  "upload_type": "dataset",
+  "description": "<p>Evaluation code, cached prompt set and item-level outputs for the study \"Sensitivity Is Not Fragility: Decomposing Prompt Effects in Instruction-Tuned and Base Language Models\". The archive contains the original experiment (hcnlp_experiment_data/, hcnlp-v7.ipynb, metrics_full.xlsx, analysis_summary.xlsx) and the re-analysis and extension study of the journal version (neurocomputing_extension/): inference and analysis scripts, item-level outputs for the Qwen2.5 family (0.5B to 7B, base and instruct, bf16 and NF4, typo seeds, per-layer hidden-state drift, content-free calibration, enlarged MNLI and ARC samples) and the derived tables. See neurocomputing_extension/README.md for reproduction steps.</p>",
+  "creators": [
+    {
+      "name": "Khandelwal, Mudit",
+      "affiliation": "Otto-von-Guericke University Magdeburg"
+    },
+    {
+      "name": "Talwar, Vishnu",
+      "affiliation": "Otto-von-Guericke University Magdeburg"
+    },
+    {
+      "name": "Konchady, Neha Lakshman",
+      "affiliation": "Otto-von-Guericke University Magdeburg"
+    },
+    {
+      "name": "Mehta, Het Darshan",
+      "affiliation": "Otto-von-Guericke University Magdeburg; Leibniz Institute for Educational Media | Georg Eckert Institute",
+      "orcid": "0009-0000-8372-3877"
+    },
+    {
+      "name": "Polignano, Marco",
+      "affiliation": "University of Bari Aldo Moro; Otto-von-Guericke University Magdeburg",
+      "orcid": "0000-0002-3939-0136"
+    },
+    {
+      "name": "Semeraro, Giovanni",
+      "affiliation": "University of Bari Aldo Moro",
+      "orcid": "0000-0001-6883-1853"
+    },
+    {
+      "name": "De Luca, Ernesto William",
+      "affiliation": "Otto-von-Guericke University Magdeburg; Leibniz Institute for Educational Media | Georg Eckert Institute",
+      "orcid": "0000-0003-3621-4118"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "v1.0",
+  "keywords": [
+    "prompt sensitivity",
+    "large language models",
+    "robustness",
+    "instruction tuning",
+    "perturbation",
+    "evaluation"
+  ]
+}
